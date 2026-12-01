@@ -1,4 +1,3 @@
-
 class Demo8 {
     int x = 10, y = 20;
 
